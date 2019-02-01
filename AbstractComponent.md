@@ -10,6 +10,3 @@ Leitet vom Interface **_IAbstractComponent_** ab.
 #### The default key, used to initialize a class instance
 
 <code>const string Key</code>
-
-## Class diagramm
-![inmemoryloader-inmemoryloaderbase](https://responsive-it.biz/Media/1170/inmemoryloader-inmemoryloaderbase.png)
