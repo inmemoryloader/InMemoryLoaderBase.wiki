@@ -1,11 +1,7 @@
-Jede InMemoryLoader-Komponente ist nach einem bestimmten Pattern aufzubauen, sie muss zwingend die abstrakte Klasse _AbstractComponent_ ableiten da die Methode Init einen Vergleich des Fake-Schlüssels Key vornimmt womit eine korrekte Initialisierung sichergestellt wird.
+# Beschreibung
+Jede InMemoryLoader-Komponente ist nach einem bestimmten Pattern aufzubauen, in diesem WIKI wird dies beschrieben - Dokumentation und Code-Beispiele sollen Euch dabei helfen. 
 
-`/// <inheritdoc />
-public bool Init(string paramArgument) 
-{ 
-    return paramArgument.Equals(Key); 
-}`
-
-* IAbstractComponent
-* IDynamicClassInfo 
-* IDynamicClassSetup
+## Inhalt
+* [IAbstractComponent](https://github.com/inmemoryloader/InMemoryLoaderBase/wiki/IAbstractComponent)
+* [IDynamicClassInfo](https://github.com/inmemoryloader/InMemoryLoaderBase/wiki/IDynamicClassInfo) 
+* [IDynamicClassSetup](https://github.com/inmemoryloader/InMemoryLoaderBase/wiki/IDynamicClassSetup)
