@@ -7,3 +7,7 @@ public bool Init(string paramArgument)
 {
     return paramArgument.Equals(Key);
 }
+
+* IAbstractComponent
+* IDynamicClassInfo 
+* IDynamicClassSetup
