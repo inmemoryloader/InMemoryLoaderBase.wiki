@@ -1,4 +1,4 @@
-## AbstractComponent 
+## Beschreibung 
 Jede Komponente muss zwingend die abstrakte Klasse **_AbstractComponent_** ableiten. Sie enthält die Methode **_Init_** die einen Vergleich des Fake-Schlüssels **_Key_** vornimmt womit eine korrekte Initialisierung sichergestellt wird. 
 
 Leitet vom Interface **_IAbstractComponent_** ab.
