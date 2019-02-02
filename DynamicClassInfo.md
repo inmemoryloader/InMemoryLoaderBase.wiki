@@ -1,12 +1,13 @@
 ## Beschreibung 
-Klasse
+Enthält Klassen-Infos einer Komponente bzw. den aufgelösten Typ inkl. aller Methoden.
 
 Leitet vom Interface **_IDynamicInfo_** ab.
 
-#### The init method which compares the given key with the one stored in the Abstract class
+#### The full class type
+<code>Type ClassType { get; set; }</code>
 
-<code>bool Init(string paramArgument)</code>
+#### Instantiated class object
+<code>object ClassObject { get; set; }</code>
 
-#### The default key, used to initialize a class instance
-
-<code>const string Key</code>
+#### All public methods
+<code>MethodInfo [] GetMethods ()</code>
