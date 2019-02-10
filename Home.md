@@ -1,2 +1,2 @@
 # Beschreibung
-Jede InMemoryLoader-Komponente ist nach einem bestimmten Pattern aufzubauen, in diesem WIKI wird dies beschrieben - Dokumentation und Code-Beispiele sollen Euch dabei helfen.
+Jede InMemoryLoader-Komponente ist nach einem bestimmten Pattern aufzubauen, zuerst scheint es ungewöhlich so viel zusätzlichen Code zu schreiben um Klasse X/Y ausführen zu können. Spätestens nach InMemmoryLoaderCommon ist es jedoch klar sein wieso weshalb warum... 
