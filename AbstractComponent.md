@@ -3,6 +3,8 @@ Jede Komponente muss zwingend die abstrakte Klasse **_AbstractComponent_** ablei
 
 Leitet vom Interface **_IAbstractComponent_** ab.
 
+***
+
 #### The init method which compares the given key with the one stored in the Abstract class
 
 <code>bool Init(string paramArgument)</code>
